@@ -1,0 +1,61 @@
+﻿  Bank System.cpp
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsDate.h(22,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsDate.h(36,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsString.h(15,14): warning C4091: 'static ': ignored on left of 'clsString::enWhatToCount' when no variable is declared
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsString.h(59,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsString.h(112,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsString.h(141,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsString.h(233,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsString.h(312,16): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsString.h(477,21): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsUser.h(183,9): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'Bank%20System.cpp')
+      E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsUser.h(34,9):
+      see declaration of 'clsUser::stLoginRegisterRecord'
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsBankClient.h(207,9): warning C4240: nonstandard extension used: access to 'clsBankClient::stTransferLogRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'Bank%20System.cpp')
+      E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsBankClient.h(31,9):
+      see declaration of 'clsBankClient::stTransferLogRecord'
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsBankClient.h(407,18): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsBankClient.h(419,19): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsFindClientScreen.h(36,27): warning C4129: 'F': unrecognized character escape sequence
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsWithdrawScreen.h(59,25): warning C4129: 'A': unrecognized character escape sequence
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsTotalBalancesScreen.h(51,54): warning C4244: 'argument': conversion from 'double' to '__int64', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsFindCurrencyScreen.h(39,27): warning C4129: 'F': unrecognized character escape sequence
+  (compiling source file 'Bank%20System.cpp')
+  
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsBankClient.h(357,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsBankClient.h(422,1): warning C4715: 'clsBankClient::Withdraw': not all control paths return a value
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsUtil.h(259,1): warning C4715: 'clsUtil::NumberToText': not all control paths return a value
+E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\Bank System\clsUser.h(353,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  Bank System.vcxproj -> E:\Users\الجميع\Desktop\Programming\c++\OPP as it Should Be Level 2 - Applications\Bank System\x64\Debug\Bank System.exe

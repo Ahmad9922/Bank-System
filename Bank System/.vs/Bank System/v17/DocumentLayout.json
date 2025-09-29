@@ -1,0 +1,452 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsDate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsDate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsUser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsUser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsLoginScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsLoginScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsMainScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsMainScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsFindCurrencyScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsFindCurrencyScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsCurrency.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsCurrency.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsCurrencyExchangeScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsCurrencyExchangeScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsFindUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsFindUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsUpdateUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsUpdateUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsDeleteUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsDeleteUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsAddNewUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsAddNewUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsManageUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsManageUserScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsTransferScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsTransferScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsTotalBalancesScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsTotalBalancesScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsWithdrawScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsWithdrawScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsDepositScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsDepositScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsTransActionsScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsTransActionsScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsFindClientScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsFindClientScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsUpdateClientScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsUpdateClientScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsDeleteClientScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsDeleteClientScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsAddNewClientScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsAddNewClientScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsBankClient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsBankClient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsInputValidate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A1ECAB84-0156-4826-B49B-EFAE53653B0C}|Bank System\\Bank System.vcxproj|solutionrelative:Bank System\\clsInputValidate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 342,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsDate.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsDate.h",
+              "RelativeDocumentMoniker": "Bank System\\clsDate.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsDate.h",
+              "RelativeToolTip": "Bank System\\clsDate.h",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAIQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T06:19:26.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "clsFindUserScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsFindUserScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsFindUserScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsFindUserScreen.h",
+              "RelativeToolTip": "Bank System\\clsFindUserScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:58:48.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "clsUpdateUserScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsUpdateUserScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsUpdateUserScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsUpdateUserScreen.h",
+              "RelativeToolTip": "Bank System\\clsUpdateUserScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:58:38.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "clsDeleteUserScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsDeleteUserScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsDeleteUserScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsDeleteUserScreen.h",
+              "RelativeToolTip": "Bank System\\clsDeleteUserScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:58:27.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "clsScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsScreen.h",
+              "RelativeToolTip": "Bank System\\clsScreen.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-09-11T06:44:09.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "clsMainScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsMainScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsMainScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsMainScreen.h",
+              "RelativeToolTip": "Bank System\\clsMainScreen.h",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAEwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:49:11.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "clsLoginScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsLoginScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsLoginScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsLoginScreen.h",
+              "RelativeToolTip": "Bank System\\clsLoginScreen.h",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-10-11T02:44:10.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "clsUser.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsUser.h",
+              "RelativeDocumentMoniker": "Bank System\\clsUser.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsUser.h",
+              "RelativeToolTip": "Bank System\\clsUser.h",
+              "ViewState": "AgIAAGsAAAAAAAAAAIAwwKsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:45:30.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "clsCurrencyExchangeScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsCurrencyExchangeScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsCurrencyExchangeScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsCurrencyExchangeScreen.h",
+              "RelativeToolTip": "Bank System\\clsCurrencyExchangeScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:59:09.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "clsFindCurrencyScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsFindCurrencyScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsFindCurrencyScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsFindCurrencyScreen.h",
+              "RelativeToolTip": "Bank System\\clsFindCurrencyScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:59:31.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "clsCurrency.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsCurrency.h",
+              "RelativeDocumentMoniker": "Bank System\\clsCurrency.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsCurrency.h",
+              "RelativeToolTip": "Bank System\\clsCurrency.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:59:20.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "clsAddNewUserScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsAddNewUserScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsAddNewUserScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsAddNewUserScreen.h",
+              "RelativeToolTip": "Bank System\\clsAddNewUserScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:58:15.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "clsManageUserScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsManageUserScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsManageUserScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsManageUserScreen.h",
+              "RelativeToolTip": "Bank System\\clsManageUserScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:58:06.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "clsTotalBalancesScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsTotalBalancesScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsTotalBalancesScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsTotalBalancesScreen.h",
+              "RelativeToolTip": "Bank System\\clsTotalBalancesScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:57:46.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "clsDepositScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsDepositScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsDepositScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsDepositScreen.h",
+              "RelativeToolTip": "Bank System\\clsDepositScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:57:35.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "clsTransActionsScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsTransActionsScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsTransActionsScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsTransActionsScreen.h",
+              "RelativeToolTip": "Bank System\\clsTransActionsScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:57:24.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "clsFindClientScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsFindClientScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsFindClientScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsFindClientScreen.h",
+              "RelativeToolTip": "Bank System\\clsFindClientScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:57:13.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "clsUpdateClientScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsUpdateClientScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsUpdateClientScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsUpdateClientScreen.h",
+              "RelativeToolTip": "Bank System\\clsUpdateClientScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:57:03.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "clsTransferScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsTransferScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsTransferScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsTransferScreen.h",
+              "RelativeToolTip": "Bank System\\clsTransferScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-08-24T18:33:29.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "clsDeleteClientScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsDeleteClientScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsDeleteClientScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsDeleteClientScreen.h",
+              "RelativeToolTip": "Bank System\\clsDeleteClientScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:56:49.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "clsWithdrawScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsWithdrawScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsWithdrawScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsWithdrawScreen.h",
+              "RelativeToolTip": "Bank System\\clsWithdrawScreen.h",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwDoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:45:22.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "clsAddNewClientScreen.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsAddNewClientScreen.h",
+              "RelativeDocumentMoniker": "Bank System\\clsAddNewClientScreen.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsAddNewClientScreen.h",
+              "RelativeToolTip": "Bank System\\clsAddNewClientScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:56:38.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "clsInputValidate.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsInputValidate.h",
+              "RelativeDocumentMoniker": "Bank System\\clsInputValidate.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsInputValidate.h",
+              "RelativeToolTip": "Bank System\\clsInputValidate.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T05:44:15.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "clsBankClient.h",
+              "DocumentMoniker": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsBankClient.h",
+              "RelativeDocumentMoniker": "Bank System\\clsBankClient.h",
+              "ToolTip": "E:\\Users\\\u0627\u0644\u062C\u0645\u064A\u0639\\Desktop\\Programming\\c\u002B\u002B\\OPP as it Should Be Level 2 - Applications\\Bank System\\Bank System\\clsBankClient.h",
+              "RelativeToolTip": "Bank System\\clsBankClient.h",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwKgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-09-10T19:13:01.56Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
